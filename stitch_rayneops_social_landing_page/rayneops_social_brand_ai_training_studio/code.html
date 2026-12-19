@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-container": "#dac5ff", "outline-variant": "#ccc3d7", "outline": "#7b7486", "secondary": "#6b38d4", "error": "#ba1a1a", "inverse-on-surface": "#eaf1ff", "on-tertiary": "#ffffff", "surface-tint": "#7331df", "inverse-primary": "#d3bbff", "tertiary-fixed-dim": "#c0c6db", "on-tertiary-fixed": "#141b2b", "on-surface-variant": "#4a4455", "primary-fixed": "#ebddff", "on-secondary-container": "#fffbff", "primary-container": "#6d28d9", "surface-container": "#e5eeff", "on-primary-fixed-variant": "#5b00c5", "surface-dim": "#cbdbf5", "on-error-container": "#93000a", "on-surface": "#0b1c30", "on-tertiary-fixed-variant": "#404758", "on-error": "#ffffff", "tertiary-fixed": "#dce2f7", "surface-container-high": "#dce9ff", "error-container": "#ffdad6", "primary-fixed-dim": "#d3bbff", "primary": "#5300b7", "secondary-fixed": "#e9ddff", "tertiary-container": "#51586a", "surface-variant": "#d3e4fe", "surface-bright": "#f8f9ff", "on-background": "#0b1c30", "on-primary": "#ffffff", "on-secondary": "#ffffff", "secondary-fixed-dim": "#d0bcff", "surface-container-lowest": "#ffffff", "tertiary": "#3a4151", "background": "#f8f9ff", "surface": "#f8f9ff", "on-primary-fixed": "#250059", "surface-container-low": "#eff4ff", "inverse-surface": "#213145", "on-secondary-fixed-variant": "#5516be", "on-tertiary-container": "#c8cee3", "on-secondary-fixed": "#23005c", "secondary-container": "#8455ef", "surface-container-highest": "#d3e4fe" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2.5rem", "space-lg": "1.5rem", "gutter": "1.5rem", "margin": "2rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-mobile": "1rem", "gutter-mobile": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "title-sm": ["Geist"], "label-md": ["Geist"], "label-sm": ["Geist"], "headline-md": ["Geist"], "body-md": ["Geist"], "headline-lg": ["Geist"], "headline-sm": ["Geist"], "headline-xl-mobile": ["Geist"], "code-inline": ["JetBrains Mono"], "title-md": ["Geist"], "body-sm": ["Geist"], "body-lg": ["Geist"], "headline-lg-mobile": ["Geist"], "headline-xl": ["Geist"] }, "fontSize": { "title-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl-mobile": ["34px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "code-inline": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }], "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.015em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "headline-xl": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.035em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center border-b border-outline-variant/20"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">hub</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-none tracking-tight">RayneOps</span><span class="font-label-sm text-label-sm text-secondary leading-tight mt-0.5">Social Intelligence</span></div></div></div><div class="px-space-sm py-space-md"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-space-xs">Navigation</span><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container-low text-primary-container font-title-sm font-medium"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="content-calendar" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Content Calendar</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="content-studio" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span><span>Content Studio</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg bg-surface-container-low text-primary-container font-title-sm font-medium transition-colors" data-path="brand-ai" href="#"><span class="material-symbols-outlined text-[20px]">auto_awesome</span><span>Brand AI</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="social-accounts" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Social Accounts</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="engagement" href="#"><span class="material-symbols-outlined text-[20px]">chat_bubble</span><span>Engagement</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">query_stats</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="billing" href="#"><span class="material-symbols-outlined text-[20px]">credit_card</span><span>Billing</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a></nav></div></div><div class="p-space-sm border-t border-outline-variant/20 flex flex-col gap-space-xs"><button class="w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container-low hover:text-on-surface transition-colors text-left" type="button"><div class="flex items-center gap-2 overflow-hidden"><div class="w-6 h-6 rounded bg-surface-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary-container text-[16px]">corporate_fare</span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Acme Corp</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Brand Workspace</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">unfold_more</span></button><div class="flex items-center justify-between p-2 rounded-lg hover:bg-surface-container-low hover:text-on-surface transition-colors cursor-pointer"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-tight">Sarah Rayne</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none mt-0.5">Admin</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">more_vert</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/20 z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-2 font-label-md text-label-md"><span class="text-on-surface-variant">Workspace</span><span class="text-outline-variant">/</span><span class="text-on-surface font-title-sm text-title-sm">Brand AI</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container-low border border-outline-variant/30"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-primary-container">AI Mode: Active</span><span class="font-label-sm text-label-sm text-outline">|</span><span class="font-label-sm text-label-sm text-on-surface-variant">Governed</span></div><div class="h-4 w-px bg-outline-variant/30 hidden md:block"></div><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><button class="flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg border border-outline-variant/30 hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md text-on-surface" type="button"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">domain</span><span class="truncate max-w-[120px]">Acme Corp</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_drop_down</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 cursor-pointer shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-16 px-space-lg py-space-lg bg-surface min-h-screen"><div class="flex flex-col w-full gap-space-lg">
+<!-- 1. PAGE HEADER -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container bg-primary-fixed px-2.5 py-0.5 rounded-full">Brand AI Studio</span>
+<span class="font-code-inline text-code-inline text-on-surface-variant">v2.4 · Governed</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Teach your AI your brand.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">The more your team understands your business, the better your content reflects it.</p>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-primary-container text-on-primary font-title-sm text-title-sm shadow-sm hover:bg-primary transition-all active:scale-95" id="previewVoiceBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Preview Brand Voice</span>
+</button>
+</div>
+</div>
+<!-- 2. BRAND PROFILE SUMMARY CARD -->
+<section class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md relative z-10">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1;">solar_power</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2.5 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Solara Energy</h3>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2.5 py-0.5 rounded-full">Demo content</span>
+</div>
+<div class="flex items-center gap-3 mt-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Brand setup: <strong class="text-on-surface font-semibold">4 of 6 sections completed</strong></span>
+<div aria-label="4 of 6 sections completed" class="flex items-center gap-1">
+<span class="w-4 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-4 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-4 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-4 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-4 h-1.5 rounded-full bg-surface-container-high"></span>
+<span class="w-4 h-1.5 rounded-full bg-surface-container-high"></span>
+</div>
+</div>
+</div>
+</div>
+<button class="self-start md:self-center flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">edit</span>
+<span>Edit Profile</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md pt-2 relative z-10">
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Industry</span>
+<span class="font-title-sm text-title-sm text-on-surface">Renewable Energy</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Target Audience</span>
+<span class="font-title-sm text-title-sm text-on-surface">Homeowners &amp; small businesses</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Primary Market</span>
+<span class="font-title-sm text-title-sm text-on-surface">Nigeria</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Preferred Tone</span>
+<span class="font-title-sm text-title-sm text-on-surface">Professional &amp; approachable</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Primary Goal</span>
+<span class="font-title-sm text-title-sm text-on-surface">Build trust &amp; educate</span>
+</div>
+</div>
+</section>
+<!-- 3. MAIN WORKSPACE (Two-column layout: Left ~58%, Right ~42%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN (~58% -> 7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg min-w-0">
+<!-- A. Conversational Brand Training -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Train Your Brand AI</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Tell your AI about your business in your own words.</p>
+</div>
+<span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+            Training Active
+          </span>
+</div>
+<!-- Conversation Thread -->
+<div class="flex flex-col gap-space-md bg-surface-container-low/60 rounded-xl p-space-md max-h-[420px] overflow-y-auto" id="chatThread">
+<!-- AI Message 1 -->
+<div class="flex items-start gap-3 max-w-[88%]">
+<div class="w-7 h-7 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl rounded-tl-sm p-3.5 shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">What makes Solara Energy different from other solar installation businesses?</p>
+</div>
+</div>
+<!-- Owner Message 1 -->
+<div class="flex items-start gap-3 max-w-[88%] self-end flex-row-reverse">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">person</span>
+</div>
+<div class="bg-primary-container text-on-primary rounded-xl rounded-tr-sm p-3.5 shadow-sm">
+<p class="font-body-md text-body-md">We focus on reliable installations, clear explanations and affordable long-term energy solutions.</p>
+</div>
+</div>
+<!-- AI Message 2 -->
+<div class="flex items-start gap-3 max-w-[88%]">
+<div class="w-7 h-7 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl rounded-tl-sm p-3.5 shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">Understood. Should your social content emphasize reliability, customer education or affordability most strongly?</p>
+</div>
+</div>
+<!-- Owner Message 2 -->
+<div class="flex items-start gap-3 max-w-[88%] self-end flex-row-reverse">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">person</span>
+</div>
+<div class="bg-primary-container text-on-primary rounded-xl rounded-tr-sm p-3.5 shadow-sm">
+<p class="font-body-md text-body-md">Reliability and education first. Avoid promising that our systems eliminate electricity costs completely.</p>
+</div>
+</div>
+<!-- AI Message 3 -->
+<div class="flex items-start gap-3 max-w-[88%]">
+<div class="w-7 h-7 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl rounded-tl-sm p-3.5 shadow-sm">
+<p class="font-body-md text-body-md text-on-surface">I've prepared two brand guidelines for your review.</p>
+</div>
+</div>
+</div>
+<!-- Proposed Knowledge Update Card -->
+<div class="bg-primary-fixed/40 rounded-xl p-space-md flex flex-col gap-3" id="proposedGuidelinesCard">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">rule</span>
+<span class="font-title-sm text-title-sm text-on-primary-fixed">Proposed Knowledge Update</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-lowest px-2.5 py-0.5 rounded-full">2 guidelines</span>
+</div>
+<ol class="flex flex-col gap-2 pl-1">
+<li class="flex items-start gap-2.5 font-body-md text-body-md text-on-surface">
+<span class="w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5">1</span>
+<span>Prioritize reliability and customer education</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-md text-body-md text-on-surface">
+<span class="w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center shrink-0 mt-0.5">2</span>
+<span>Avoid absolute claims about eliminating electricity costs</span>
+</li>
+</ol>
+<div class="flex items-center gap-2 pt-1 flex-wrap">
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-title-sm text-title-sm hover:bg-primary transition-colors shadow-sm" id="saveGuidelinesBtn" type="button">
+              Save Guidelines
+            </button>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+              Edit
+            </button>
+<button class="px-3.5 py-2 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low hover:text-on-surface transition-colors" id="discardGuidelinesBtn" type="button">
+              Discard
+            </button>
+</div>
+</div>
+<!-- Chat Composer -->
+<div class="flex flex-col gap-2">
+<form class="flex items-center gap-2 bg-surface-container-low rounded-xl p-2" id="chatForm">
+<button class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors shrink-0" title="Attach brand material" type="button">
+<span class="material-symbols-outlined text-[20px]">attach_file</span>
+</button>
+<input class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none px-1" id="chatInput" placeholder="Tell your AI more about your brand..." type="text"/>
+<button class="p-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors shrink-0 flex items-center justify-center" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</form>
+<span class="font-body-sm text-body-sm text-on-surface-variant px-1">Your changes are reviewed before being saved.</span>
+</div>
+</section>
+<!-- B. Structured Brand Knowledge (Tabbed card) -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Structured Brand Knowledge</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last updated: Today, 10:24 AM</span>
+</div>
+<!-- Tabs -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1" role="tablist">
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shrink-0 transition-colors" data-tab="identity" type="button">Identity</button>
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors" data-tab="audience" type="button">Audience</button>
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors" data-tab="products" type="button">Products</button>
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors" data-tab="voice" type="button">Voice</button>
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors" data-tab="rules" type="button">Content Rules</button>
+<button class="knowledge-tab px-3.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md shrink-0 transition-colors" data-tab="examples" type="button">Examples</button>
+</div>
+<!-- Tab Content -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md" id="tabContent">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Mission</span>
+<p class="font-body-md text-body-md text-on-surface">Deliver dependable, transparent solar-hybrid energy systems that empower Nigerian homes and small businesses with predictable daily power.</p>
+</div>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm shrink-0 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-lowest rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Core Values</span>
+<p class="font-body-sm text-body-sm text-on-surface">Engineering reliability, honest sizing advice, and long-term customer support.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Positioning</span>
+<p class="font-body-sm text-body-sm text-on-surface">Trusted technical partner rather than a discount hardware reseller.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- C. Knowledge Upload ("Add Brand Materials") -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Add Brand Materials</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Supports PDF, DOCX, TXT, Previous social posts, or Website URL.</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col items-center justify-center text-center gap-2 cursor-pointer hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[22px]">cloud_upload</span>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface">Drag and drop files here, or <span class="text-primary-container underline">browse</span></p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Max file size 25MB · Paste a website URL to extract copy</span>
+</div>
+<!-- Uploaded File Item -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-xl p-3.5">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Solara Brand Guide.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2.4 MB · Extracted 14 brand rules</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm shrink-0 shadow-sm">Ready</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Review extracted knowledge before using it.</span>
+</section>
+</div>
+<!-- RIGHT COLUMN (~42% -> 5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg min-w-0">
+<!-- A. Live Content Preview ("See How Your Brand Sounds") -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">See How Your Brand Sounds</h3>
+<span class="material-symbols-outlined text-[20px] text-primary-container">auto_awesome</span>
+</div>
+<!-- Platform Selector Pills -->
+<div class="flex items-center gap-1.5 flex-wrap">
+<button class="platform-pill px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-colors" data-platform="LinkedIn" type="button">LinkedIn</button>
+<button class="platform-pill px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" data-platform="Facebook" type="button">Facebook</button>
+<button class="platform-pill px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" data-platform="Instagram" type="button">Instagram</button>
+<button class="platform-pill px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" data-platform="X" type="button">X</button>
+</div>
+<!-- Generated Post Preview Card -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">solar_power</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm text-on-surface">Solara Energy</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="previewPlatformBadge">· LinkedIn</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grounded in Brand Identity &amp; Solara Brand Guide.pdf</span>
+</div>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm shrink-0">Educational</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface bg-surface-container-lowest rounded-lg p-3.5 shadow-sm" id="previewPostText">
+            Reliable solar energy starts with understanding your needs. Before choosing a system, consider your daily energy usage, essential appliances and backup requirements.
+          </p>
+<!-- Actions -->
+<div class="flex items-center gap-2 flex-wrap pt-1">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-sm" id="regenerateBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Regenerate</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary-container">tune</span>
+<span>Improve Tone</span>
+</button>
+<button class="ml-auto px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors shadow-sm" type="button">
+              Save as Draft
+            </button>
+</div>
+</div>
+<!-- Feedback Row -->
+<div class="flex items-center justify-between pt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Does this match your brand?</span>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-primary-fixed hover:text-primary text-on-surface-variant font-label-sm text-label-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">thumb_up</span>
+<span>Sounds like us</span>
+</button>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-low hover:bg-error-container hover:text-on-error-container text-on-surface-variant font-label-sm text-label-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">thumb_down</span>
+<span>Needs adjustment</span>
+</button>
+</div>
+</div>
+</section>
+<!-- B. Brand Voice Configuration Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Brand Voice Configuration</h3>
+<!-- Tone -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tone</span>
+<div class="flex items-center gap-1.5 flex-wrap">
+<button class="voice-pill px-3 py-1 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md" type="button">Professional</button>
+<button class="voice-pill px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Friendly</button>
+<button class="voice-pill px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Educational</button>
+<button class="voice-pill px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Bold</button>
+<button class="voice-pill px-3 py-1 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md" type="button">Custom</button>
+</div>
+</div>
+<!-- Writing Length & Emoji Usage -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Writing Length</span>
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">Concise</button>
+<button class="flex-1 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm" type="button">Balanced</button>
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">Detailed</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Emoji Usage</span>
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">None</button>
+<button class="flex-1 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm" type="button">Minimal</button>
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">Moderate</button>
+</div>
+</div>
+</div>
+<!-- Hashtag Preference & Language -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Hashtag Preference</span>
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="flex-1 py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm" type="button">Minimal</button>
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">Suggested</button>
+<button class="flex-1 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm" type="button">Custom</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Preferred Language</span>
+<div class="bg-surface-container-low rounded-lg px-3 py-1.5 flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface">English</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Words to Avoid -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Words to Avoid</span>
+<div class="flex items-center gap-1.5 flex-wrap bg-surface-container-low rounded-xl p-2.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+              free electricity
+              <button class="hover:opacity-75" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+              zero bills
+              <button class="hover:opacity-75" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">+ Add</button>
+</div>
+</div>
+<!-- Brand Terminology -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Brand Terminology</span>
+<div class="flex items-center gap-1.5 flex-wrap bg-surface-container-low rounded-xl p-2.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">
+              clean backup
+              <button class="hover:opacity-75" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">
+              solar-hybrid
+              <button class="hover:opacity-75" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">+ Add</button>
+</div>
+</div>
+</section>
+<!-- C. Brand Readiness Checklist -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Brand Readiness Checklist</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 of 6 complete</span>
+</div>
+<ul class="flex flex-col gap-2.5">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Business profile completed</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Audience defined</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Products described</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Voice configured</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Content rules reviewed</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Example posts approved</span>
+</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const platformPosts = {
+      LinkedIn: "Reliable solar energy starts with understanding your needs. Before choosing a system, consider your daily energy usage, essential appliances and backup requirements.",
+      Facebook: "Thinking about solar for your home or shop? Start by listing your essential appliances and daily backup hours—our team helps you size a clean backup system that lasts.",
+      Instagram: "Dependable power begins with honest sizing. ⚡ Before installing solar-hybrid backup, map out your daily load and essential appliances.",
+      X: "Reliable solar starts with right-sizing. Know your daily load, essential appliances, and backup hours before you invest."
+    };
+
+    const platformPills = document.querySelectorAll('.platform-pill');
+    const previewPlatformBadge = document.getElementById('previewPlatformBadge');
+    const previewPostText = document.getElementById('previewPostText');
+
+    platformPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        platformPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary');
+          p.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        pill.classList.add('bg-primary-container', 'text-on-primary');
+        const platform = pill.getAttribute('data-platform');
+        previewPlatformBadge.textContent = `· ${platform}`;
+        previewPostText.textContent = platformPosts[platform] || platformPosts.LinkedIn;
+      });
+    });
+
+    const knowledgeTabs = document.querySelectorAll('.knowledge-tab');
+    const tabContent = document.getElementById('tabContent');
+    const tabData = {
+      identity: {
+        label: 'Mission',
+        text: 'Deliver dependable, transparent solar-hybrid energy systems that empower Nigerian homes and small businesses with predictable daily power.',
+        c1Title: 'Core Values',
+        c1Text: 'Engineering reliability, honest sizing advice, and long-term customer support.',
+        c2Title: 'Positioning',
+        c2Text: 'Trusted technical partner rather than a discount hardware reseller.'
+      },
+      audience: {
+        label: 'Primary Audience',
+        text: 'Homeowners, clinic operators, and small business owners in Nigeria seeking dependable daily backup power.',
+        c1Title: 'Key Pain Points',
+        c1Text: 'Unpredictable grid supply, high fuel costs, and confusing system sizing.',
+        c2Title: 'Decision Drivers',
+        c2Text: 'Warranty clarity, installer track record, and transparent total cost.'
+      },
+      products: {
+        label: 'Core Offerings',
+        text: 'Solar-hybrid inverter packages, lithium battery storage, and commercial rooftop installations.',
+        c1Title: 'Residential Kits',
+        c1Text: '3kVA to 10kVA clean backup systems tailored for essential home loads.',
+        c2Title: 'Commercial',
+        c2Text: 'Custom-engineered hybrid systems for offices, pharmacies, and retail.'
+      },
+      voice: {
+        label: 'Voice Summary',
+        text: 'Professional, approachable, and educational—never overpromising or using hype.',
+        c1Title: 'Do',
+        c1Text: 'Explain technical concepts in plain language with practical examples.',
+        c2Title: 'Avoid',
+        c2Text: 'Claims of zero electricity bills or instant, maintenance-free magic.'
+      },
+      rules: {
+        label: 'Content Guardrails',
+        text: 'Always prioritize reliability and customer education before promotional calls to action.',
+        c1Title: 'Compliance',
+        c1Text: 'Include realistic sizing disclaimers when quoting backup hours.',
+        c2Title: 'Formatting',
+        c2Text: 'Keep paragraphs scannable with clear takeaways.'
+      },
+      examples: {
+        label: 'Approved Examples',
+        text: 'Educational breakdowns on inverter sizing, battery care, and load management.',
+        c1Title: 'Top Performing',
+        c1Text: '"3 questions to ask before sizing your home solar-hybrid system."',
+        c2Title: 'Engagement Style',
+        c2Text: 'Invite questions about daily appliance loads in the comments.'
+      }
+    };
+
+    knowledgeTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        knowledgeTabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        tab.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+        const key = tab.getAttribute('data-tab');
+        const d = tabData[key];
+        if (d) {
+          tabContent.innerHTML = `
+            <div class="flex items-start justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">${d.label}</span>
+                <p class="font-body-md text-body-md text-on-surface">${d.text}</p>
+              </div>
+              <button type="button" class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[14px]">edit</span>
+                <span>Edit</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div class="bg-surface-container-lowest rounded-lg p-3.5 flex flex-col gap-1">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">${d.c1Title}</span>
+                <p class="font-body-sm text-body-sm text-on-surface">${d.c1Text}</p>
+              </div>
+              <div class="bg-surface-container-lowest rounded-lg p-3.5 flex flex-col gap-1">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">${d.c2Title}</span>
+                <p class="font-body-sm text-body-sm text-on-surface">${d.c2Text}</p>
+              </div>
+            </div>
+          `;
+        }
+      });
+    });
+
+    const saveBtn = document.getElementById('saveGuidelinesBtn');
+    const discardBtn = document.getElementById('discardGuidelinesBtn');
+    const proposedCard = document.getElementById('proposedGuidelinesCard');
+    if (saveBtn && proposedCard) {
+      saveBtn.addEventListener('click', () => {
+        proposedCard.innerHTML = `
+          <div class="flex items-center gap-2 text-primary">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span class="font-title-sm text-title-sm">2 brand guidelines saved to Content Rules.</span>
+          </div>
+        `;
+      });
+    }
+    if (discardBtn && proposedCard) {
+      discardBtn.addEventListener('click', () => {
+        proposedCard.style.display = 'none';
+      });
+    }
+
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    const chatThread = document.getElementById('chatThread');
+    if (chatForm && chatInput && chatThread) {
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = chatInput.value.trim();
+        if (!val) return;
+        const msg = document.createElement('div');
+        msg.className = 'flex items-start gap-3 max-w-[88%] self-end flex-row-reverse';
+        msg.innerHTML = `
+          <div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+            <span class="material-symbols-outlined text-[16px]">person</span>
+          </div>
+          <div class="bg-primary-container text-on-primary rounded-xl rounded-tr-sm p-3.5 shadow-sm">
+            <p class="font-body-md text-body-md"></p>
+          </div>
+        `;
+        msg.querySelector('p').textContent = val;
+        chatThread.appendChild(msg);
+        chatInput.value = '';
+        chatThread.scrollTop = chatThread.scrollHeight;
+      });
+    }
+  })();
+</script></main></div></body></html>

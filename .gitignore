@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# Testing & Build
+dist/
+build/
+.next/
+out/
+coverage/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+celerybeat-schedule
+
+# Local databases / artifacts
+*.db
+*.db-journal
+tests/e2e/test-results/
+tests/e2e/playwright-report/

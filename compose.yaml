@@ -1,0 +1,134 @@
+# Full LOCAL stack in containers (mock integrations by default). Not a production deployment.
+#   docker compose up -d --build
+# Web:  http://localhost:3200    API: http://localhost:4200
+# Postgres and Redis are NOT published to the host; they live on the private network.
+name: rayneops-social
+
+x-api-env: &api-env
+  APP_ENV: ${APP_ENV:-development}
+  APP_SECRET_KEY: ${APP_SECRET_KEY:-dev-only-insecure-secret-change-me}
+  DATABASE_URL: postgresql://rayneops_social:${DB_PASSWORD:-rayneops_social_local}@postgres:5432/rayneops_social
+  REDIS_URL: redis://redis:6379/0
+  CORS_ORIGINS: http://localhost:3200,http://127.0.0.1:3200
+  PUBLIC_APP_URL: http://localhost:3200
+  DEFAULT_AI_PROVIDER: ${DEFAULT_AI_PROVIDER:-mock}
+  NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+  NVIDIA_MODEL: ${NVIDIA_MODEL:-}
+  NVIDIA_BASE_URL: ${NVIDIA_BASE_URL:-https://integrate.api.nvidia.com/v1}
+  NVIDIA_MAX_TOKENS: ${NVIDIA_MAX_TOKENS:-1024}
+  NVIDIA_ENABLE_THINKING: ${NVIDIA_ENABLE_THINKING:-false}
+  SOCIAL_PUBLISH_MODE: mock
+  EMAIL_MODE: ${EMAIL_MODE:-mock}
+  BREVO_API_KEY: ${BREVO_API_KEY:-}
+  BREVO_SENDER_EMAIL: ${BREVO_SENDER_EMAIL:-noreply@rayneops.dev}
+  PAYMENTS_MODE: mock
+
+services:
+  postgres:
+    image: ankane/pgvector:v0.5.1
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rayneops_social
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-rayneops_social_local}
+      POSTGRES_DB: rayneops_social
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rayneops_social -d rayneops_social"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits: { memory: 192m }
+
+  migrate:
+    build:
+      context: .
+      dockerfile: infra/docker/Dockerfile.api
+    image: rayneops-social-api:local
+    command: ["alembic", "upgrade", "head"]
+    environment: *api-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  api:
+    image: rayneops-social-api:local
+    restart: unless-stopped
+    environment: *api-env
+    ports:
+      - "127.0.0.1:4200:4200"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:4200/health/ready',timeout=3).status==200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+  worker:
+    image: rayneops-social-api:local
+    restart: unless-stopped
+    command: ["celery", "-A", "celery_app.celery_app", "worker", "-Q", "rayneops_social", "--loglevel=info", "--concurrency=2"]
+    environment: *api-env
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+  web:
+    build:
+      context: .
+      dockerfile: infra/docker/Dockerfile.web
+      args:
+        # Baked into the browser bundle: the browser calls the API via the host-published port.
+        NEXT_PUBLIC_API_URL: http://localhost:4200
+    image: rayneops-social-web:local
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3200:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+volumes:
+  pgdata:
+    name: rayneops_social_pgdata
+  redisdata:
+    name: rayneops_social_redisdata

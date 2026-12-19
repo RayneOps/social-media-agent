@@ -1,0 +1,11 @@
+# Kept for compatibility. compose.yaml runs the worker from the API image
+# (rayneops-social-api:local) with a celery command instead of building this.
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 PYTHONPATH=/app
+WORKDIR /app
+COPY apps/api/requirements.txt ./requirements.txt
+RUN pip install -r requirements.txt
+COPY apps/api/ ./
+RUN rm -rf .venv *.db __pycache__ && useradd --create-home --uid 10001 app && chown -R app:app /app
+USER app
+CMD ["celery", "-A", "celery_app.celery_app", "worker", "-Q", "rayneops_social", "--loglevel=info"]

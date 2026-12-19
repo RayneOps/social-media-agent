@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#dce2f7", "on-primary-fixed-variant": "#5b00c5", "on-error-container": "#93000a", "on-tertiary-container": "#c8cee3", "on-tertiary-fixed-variant": "#404758", "on-secondary": "#ffffff", "on-error": "#ffffff", "surface-container-low": "#eff4ff", "secondary-fixed": "#e9ddff", "surface-variant": "#d3e4fe", "on-tertiary-fixed": "#141b2b", "on-primary": "#ffffff", "on-background": "#0b1c30", "primary": "#5300b7", "error-container": "#ffdad6", "tertiary-fixed-dim": "#c0c6db", "surface-container": "#e5eeff", "background": "#f8f9ff", "primary-container": "#6d28d9", "on-surface-variant": "#4a4455", "inverse-surface": "#213145", "surface": "#f8f9ff", "inverse-on-surface": "#eaf1ff", "surface-tint": "#7331df", "on-secondary-fixed": "#23005c", "on-tertiary": "#ffffff", "surface-container-high": "#dce9ff", "tertiary": "#3a4151", "on-secondary-fixed-variant": "#5516be", "primary-fixed-dim": "#d3bbff", "surface-container-lowest": "#ffffff", "inverse-primary": "#d3bbff", "primary-fixed": "#ebddff", "outline-variant": "#ccc3d7", "outline": "#7b7486", "secondary-fixed-dim": "#d0bcff", "surface-container-highest": "#d3e4fe", "surface-dim": "#cbdbf5", "on-secondary-container": "#fffbff", "secondary": "#6b38d4", "on-surface": "#0b1c30", "secondary-container": "#8455ef", "on-primary-fixed": "#250059", "surface-bright": "#f8f9ff", "on-primary-container": "#dac5ff", "error": "#ba1a1a", "tertiary-container": "#51586a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-xl": "2.5rem", "margin": "2rem", "gutter": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "gutter-mobile": "1rem", "margin-mobile": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "label-sm": ["Geist"], "body-md": ["Geist"], "headline-md": ["Geist"], "label-md": ["Geist"], "title-sm": ["Geist"], "headline-lg": ["Geist"], "headline-sm": ["Geist"], "headline-xl-mobile": ["Geist"], "code-inline": ["JetBrains Mono"], "title-md": ["Geist"], "headline-lg-mobile": ["Geist"], "body-sm": ["Geist"], "headline-xl": ["Geist"], "body-lg": ["Geist"] }, "fontSize": { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "title-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl-mobile": ["34px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "code-inline": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }], "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.015em", "fontWeight": "500" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-xl": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.035em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center border-b border-outline-variant/20"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">hub</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-none tracking-tight">RayneOps</span><span class="font-label-sm text-label-sm text-secondary leading-tight mt-0.5">Social Intelligence</span></div></div></div><div class="px-space-sm py-space-md"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-space-xs">Navigation</span><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container-low text-primary-container font-title-sm font-medium"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="content-calendar" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Content Calendar</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="content-studio" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span><span>Content Studio</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="brand-ai" href="#"><span class="material-symbols-outlined text-[20px]">auto_awesome</span><span>Brand AI</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg bg-surface-container-low text-primary-container font-title-sm font-medium transition-colors" data-path="social-accounts" href="#"><span class="material-symbols-outlined text-[20px] text-primary-container">groups</span><span>Social Accounts</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="engagement" href="#"><span class="material-symbols-outlined text-[20px]">chat_bubble</span><span>Engagement</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">query_stats</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="billing" href="#"><span class="material-symbols-outlined text-[20px]">credit_card</span><span>Billing</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a></nav></div></div><div class="p-space-sm border-t border-outline-variant/20 flex flex-col gap-space-xs"><button class="w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container-low hover:text-on-surface transition-colors text-left" type="button"><div class="flex items-center gap-2 overflow-hidden"><div class="w-6 h-6 rounded bg-surface-container flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary-container text-[16px]">corporate_fare</span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Acme Corp</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Brand Workspace</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">unfold_more</span></button><div class="flex items-center justify-between p-2 rounded-lg hover:bg-surface-container-low hover:text-on-surface transition-colors cursor-pointer"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-tight">Sarah Rayne</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none mt-0.5">Admin</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">more_vert</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/20 z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-2 font-label-md text-label-md"><span class="text-on-surface-variant">Workspace</span><span class="text-outline-variant">/</span><span class="text-on-surface font-title-sm text-title-sm">Social Accounts</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container-low border border-outline-variant/30"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-primary-container">AI Mode: Active</span><span class="font-label-sm text-label-sm text-outline">|</span><span class="font-label-sm text-label-sm text-on-surface-variant">Governed</span></div><div class="h-4 w-px bg-outline-variant/30 hidden md:block"></div><button class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><button class="flex items-center gap-1.5 px-space-sm py-1.5 rounded-lg border border-outline-variant/30 hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md text-on-surface" type="button"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">domain</span><span class="truncate max-w-[120px]">Acme Corp</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_drop_down</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 cursor-pointer shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-16 px-space-lg py-space-lg bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Page Header -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm mb-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Your Social Accounts</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm uppercase tracking-wide">
+          Multi-Tenant Live
+        </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Manage the platforms your AI team creates, orchestrates, and autonomously publishes content for.
+      </p>
+</div>
+<!-- Top Action Buttons -->
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors shadow-sm font-title-sm text-title-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">sync</span>
+<span>Refresh Connections</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors shadow-sm font-title-sm text-title-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Connect Account</span>
+</button>
+</div>
+</div>
+<!-- Informational Callout Banner -->
+<div class="flex items-start sm:items-center gap-3 p-space-md rounded-xl bg-surface-container-lowest shadow-sm mb-space-lg">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[20px]">verified_user</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface">
+<span class="font-title-sm text-title-sm text-on-surface">Zero-Credential Architecture:</span>
+        Publishing permissions depend on each platform's API access and account tier. All tokens are negotiated via official OAuth2 PKCE handshakes without storing passwords.
+      </p>
+</div>
+<span class="hidden md:inline-flex items-center gap-1 font-code-inline text-code-inline text-on-surface-variant px-2.5 py-1 rounded bg-surface-container-low">
+      TLS 1.3 • AES-256 HSM
+    </span>
+</div>
+<!-- Connection Summary KPIs (3 Compact Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mb-space-lg">
+<!-- Card 1 -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant">Connected Accounts</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+          Demo Data
+        </span>
+</div>
+<div class="flex items-baseline gap-3">
+<span class="font-headline-xl text-headline-xl text-on-surface font-semibold">3</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Active channel pipelines</span>
+</div>
+<div class="mt-4 flex items-center gap-2 pt-3 bg-surface-container-low/40 rounded px-2.5 py-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface">100% token validity on Meta &amp; LinkedIn</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant">Accounts Requiring Attention</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+          Warning: OAuth Refresh Required
+        </span>
+</div>
+<div class="flex items-baseline gap-3">
+<span class="font-headline-xl text-headline-xl text-error font-semibold">1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">X token re-auth needed</span>
+</div>
+<div class="mt-4 flex items-center gap-2 pt-3 bg-error-container/30 rounded px-2.5 py-1.5">
+<span class="material-symbols-outlined text-[16px] text-error">error</span>
+<span class="font-body-sm text-body-sm text-error">Dispatches paused for @acme</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-on-surface-variant">Platforms Available</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+          Enterprise OAuth2 Ready
+        </span>
+</div>
+<div class="flex items-baseline gap-3">
+<span class="font-headline-xl text-headline-xl text-on-surface font-semibold">4</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">LinkedIn, Facebook, IG, X configured</span>
+</div>
+<div class="mt-4 flex items-center gap-2 pt-3 bg-surface-container-low/40 rounded px-2.5 py-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary-container">hub</span>
+<span class="font-body-sm text-body-sm text-on-surface">Threads &amp; YouTube ready for enablement</span>
+</div>
+</div>
+</div>
+<!-- Main Workspace Grid (Two Columns: ~62% Left, ~38% Right) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: Platform Cards, Matrix & Security Audit (~62% = 7.5 cols approx -> xl:col-span-7 or 8) -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg">
+<!-- SECTION A: Platform Connection Grid (2x2) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">lan</span>
+<h2 class="font-title-md text-title-md text-on-surface">Configured Platforms</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 Channels Defined</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Card 1: LinkedIn -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container font-semibold">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight">LinkedIn</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Marketing Platform</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">
+                  Connected (Company Page)
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                Create and manage professional content for authorized LinkedIn accounts or Pages.
+              </p>
+<div class="p-3 rounded-lg bg-surface-container-low mb-4">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authorized Entity</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary-container font-medium">Connected &amp; Authorized</span>
+</div>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface font-medium truncate">
+                  Acme Technologies, Inc. <span class="text-on-surface-variant font-normal">(@acme-corp)</span>
+</p>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-surface-container text-primary-container hover:bg-surface-container-high transition-colors font-label-md text-label-md text-center" type="button">
+                Manage Account
+              </button>
+<button class="py-1.5 px-3 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" type="button">
+                View Permissions
+              </button>
+</div>
+</div>
+<!-- Card 2: Facebook Pages -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container font-semibold">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"></path></svg>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight">Facebook Pages</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Meta Graph API</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">
+                  Connected (1 Page)
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+                Manage content for Facebook Pages you are authorized to administer.
+              </p>
+<div class="p-3 rounded-lg bg-surface-container-low mb-4">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authorized Entity</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary-container font-medium">Connected &amp; Authorized</span>
+</div>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface font-medium truncate">
+                  Acme Global Solutions <span class="text-on-surface-variant font-normal">(fb.com/acmeglobal)</span>
+</p>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-surface-container text-primary-container hover:bg-surface-container-high transition-colors font-label-md text-label-md text-center" type="button">
+                Manage Account
+              </button>
+<button class="py-1.5 px-3 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" type="button">
+                View Permissions
+              </button>
+</div>
+</div>
+<!-- Card 3: Instagram Professional -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container font-semibold">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight">Instagram</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Business Graph</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">
+                  Connected (Business)
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">
+                Prepare and publish supported visual content for eligible professional accounts.
+              </p>
+<div class="mb-3 px-2 py-1 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+                Meta Business Suite permissions active.
+              </div>
+<div class="p-3 rounded-lg bg-surface-container-low mb-4">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authorized Entity</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary-container font-medium">Connected &amp; Authorized</span>
+</div>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface font-medium truncate">
+                  Acme HQ <span class="text-on-surface-variant font-normal">(@acme_hq)</span>
+</p>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-surface-container text-primary-container hover:bg-surface-container-high transition-colors font-label-md text-label-md text-center" type="button">
+                Manage Account
+              </button>
+<button class="py-1.5 px-3 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" type="button">
+                View Permissions
+              </button>
+</div>
+</div>
+<!-- Card 4: X (formerly Twitter) -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-start justify-between gap-2 mb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container font-semibold">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-on-surface font-semibold leading-tight">X</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">API v2 Developer</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm shrink-0">
+                  Attention Required
+                </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">
+                Manage supported posts and account activity through authorized API access.
+              </p>
+<div class="mb-3 px-2 py-1 rounded bg-error-container/30 text-on-error-container font-label-sm text-label-sm">
+                Enterprise OAuth token refresh required to resume dispatch.
+              </div>
+<div class="p-3 rounded-lg bg-surface-container-low mb-4">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authorized Entity</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm text-error font-medium">Session Expired (2h ago)</span>
+</div>
+</div>
+<p class="font-title-sm text-title-sm text-on-surface font-medium truncate">
+                  Acme Corp <span class="text-on-surface-variant font-normal">(@acme)</span>
+</p>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-1.5 px-3 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors font-label-md text-label-md text-center" type="button">
+                Reconnect X
+              </button>
+<button class="py-1.5 px-3 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" type="button">
+                API Diagnostics
+              </button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION B: Publishing Capability Matrix -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="mb-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary-container text-[20px]">table_chart</span>
+<h2 class="font-title-md text-title-md text-on-surface">Platform Publishing Capability Matrix</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Honest feature availability by platform API scope and content type.
+          </p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase">
+<th class="py-2.5 px-3 rounded-l-lg">Capability / Format</th>
+<th class="py-2.5 px-3">LinkedIn</th>
+<th class="py-2.5 px-3">Facebook Pages</th>
+<th class="py-2.5 px-3">Instagram Pro</th>
+<th class="py-2.5 px-3 rounded-r-lg">X</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Text Posts</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Single &amp; Multi-Images</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Document Carousels (PDF)</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Video / Native Clips</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Permission Req</span></td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Stories (Ephemeral)</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Reels / Vertical Video</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Not Available</span></td>
+</tr>
+<!-- Row 7 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">Community Comment Triage</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Permission Req</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Permission Req</span></td>
+</tr>
+<!-- Row 8 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-3 font-medium">First-Party Analytics Sync</td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+<td class="py-3 px-3"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Supported</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- SECTION C: Account Health & Security Audit -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">security</span>
+<h2 class="font-title-md text-title-md text-on-surface">Security &amp; Governance Audit</h2>
+</div>
+<span class="font-code-inline text-code-inline text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">
+            SOC-2 Type II Validated
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md mb-4">
+<div class="p-3.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last OAuth Authorization</span>
+<span class="font-title-sm text-title-sm text-on-surface font-medium">Oct 18, 2024 via Okta SSO</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Initiated by workspace admin: sarah@acme.corp</span>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Token Expiry Guard</span>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-title-sm text-title-sm text-on-surface font-medium">14-Day Cycle Active</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Proactive cryptographic token refresh cycle</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low/70 mb-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">policy</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+<span class="font-medium text-on-surface">Zero-Credential Policy:</span> RayneOps never stores social passwords or unencrypted tokens. All permissions conform to least-privilege OAuth2 scopes.
+          </p>
+</div>
+<!-- Chronological audit log -->
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2">
+          Recent Connection Activity (Demo Logs)
+        </span>
+<div class="flex flex-col gap-2">
+<div class="flex items-start gap-2.5 p-2 rounded hover:bg-surface-container-low/50 transition-colors">
+<span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">warning</span>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                Token refresh reminder dispatched for X (@acme) by System Guard
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Oct 25, 08:30 AM • Automated trigger</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded hover:bg-surface-container-low/50 transition-colors">
+<span class="material-symbols-outlined text-primary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                LinkedIn Company Page re-authorized by Sarah Rayne (Admin)
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Oct 18, 10:15 AM • OAuth2 Scope Refresh</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-2 rounded hover:bg-surface-container-low/50 transition-colors">
+<span class="material-symbols-outlined text-primary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface font-medium truncate">
+                Instagram Business Graph scopes confirmed by Sarah Rayne
+              </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Oct 12, 02:40 PM • Meta Graph Handshake</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Active Account Drawer / Inspector & OAuth Flow Modal (~38% = 4.5 or 5 cols -> xl:col-span-5) -->
+<div class="xl:col-span-5 flex flex-col gap-space-lg">
+<!-- COMPONENT A: Connected Account Detail Inspector -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<!-- Drawer Header / Selected Platform Banner -->
+<div class="flex items-start justify-between gap-3 pb-4 mb-4 bg-surface-container-low/60 -mx-5 -mt-5 p-5 rounded-t-xl">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest shadow-sm flex items-center justify-center text-primary-container shrink-0">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Solara Energy</h3>
+<span class="material-symbols-outlined text-primary-container text-[16px]">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">@solara-energy • LinkedIn Company Page</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">
+            Live • Governed
+          </span>
+</div>
+<!-- Field Attributes -->
+<div class="flex flex-col gap-3 mb-5">
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Platform Endpoint</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">LinkedIn Marketing Developer API</span>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Account Type</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Organization / Company Page</span>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Connection Status</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Active &amp; Syncing (142ms)</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authorized Scopes</span>
+<div class="flex flex-wrap gap-1 mt-0.5">
+<span class="font-code-inline text-code-inline px-2 py-0.5 rounded bg-surface-container text-on-surface">w_organization_social</span>
+<span class="font-code-inline text-code-inline px-2 py-0.5 rounded bg-surface-container text-on-surface">r_organization_social</span>
+<span class="font-code-inline text-code-inline px-2 py-0.5 rounded bg-surface-container text-on-surface">r_basicprofile</span>
+<span class="font-code-inline text-code-inline px-2 py-0.5 rounded bg-surface-container text-on-surface">rw_organization_admin</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last Successful Sync</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Today at 10:45 AM (5 mins ago)</span>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Token Lifecycle</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Valid for 52 days (Auto-refresh on)</span>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dispatched Workload</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">18 posts scheduled this month</span>
+</div>
+<div class="flex items-center justify-between py-1.5 bg-surface-container-low/40 rounded px-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Connection Owner</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Sarah Rayne (Admin)</span>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex items-center gap-2">
+<button class="flex-1 py-2 px-3 rounded-lg bg-surface-container text-primary-container hover:bg-surface-container-high transition-colors font-title-sm text-title-sm text-center" type="button">
+              Reconnect
+            </button>
+<button class="flex-1 py-2 px-3 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors font-title-sm text-title-sm text-center" type="button">
+              View Permissions Matrix
+            </button>
+</div>
+<button class="w-full py-2 px-3 rounded-lg bg-error-container/30 text-error hover:bg-error-container hover:text-on-error-container transition-colors font-title-sm text-title-sm text-center" type="button">
+            Disconnect Account
+          </button>
+</div>
+<!-- Security Note -->
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary-container shrink-0">lock</span>
+<p class="font-body-sm text-body-sm">
+            Access tokens are stored in hardware security modules (HSM) with AES-256 encryption and are never visible in UI.
+          </p>
+</div>
+</div>
+<!-- COMPONENT B: OAuth2 Connection Flow Modal Component (Preview / Active State) -->
+<div class="p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col relative overflow-hidden">
+<!-- Ambient Top Accent Gradient -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary-container"></div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">add_link</span>
+<h3 class="font-title-md text-title-md text-on-surface">Connect New Platform</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+            Secure OAuth2 Redirect
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+          LinkedIn Authorization Wizard • Step-by-step pipeline configuration.
+        </p>
+<!-- Stepper -->
+<div class="flex flex-col gap-3 mb-5">
+<!-- Step 1 (Completed) -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="flex-1">
+<span class="font-title-sm text-title-sm text-on-surface font-medium">1. Review platform permissions</span>
+<span class="font-label-sm text-label-sm text-primary-container block">Completed</span>
+</div>
+</div>
+<!-- Step 2 (Active) -->
+<div class="flex items-center gap-3 p-2 rounded-lg bg-surface-container-low">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 font-label-sm text-label-sm font-semibold">
+              2
+            </div>
+<div class="flex-1">
+<span class="font-title-sm text-title-sm text-primary-container font-semibold">2. Continue to LinkedIn</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Pending external redirect authorization</span>
+</div>
+</div>
+<!-- Step 3 (Pending) -->
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 font-label-sm text-label-sm">
+              3
+            </div>
+<div class="flex-1">
+<span class="font-body-sm text-body-sm text-on-surface">3. Authorize account</span>
+</div>
+</div>
+<!-- Step 4 (Pending) -->
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 font-label-sm text-label-sm">
+              4
+            </div>
+<div class="flex-1">
+<span class="font-body-sm text-body-sm text-on-surface">4. Select eligible Company Page</span>
+</div>
+</div>
+<!-- Step 5 (Pending) -->
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 font-label-sm text-label-sm">
+              5
+            </div>
+<div class="flex-1">
+<span class="font-body-sm text-body-sm text-on-surface">5. Confirm &amp; activate pipeline</span>
+</div>
+</div>
+</div>
+<!-- Explanatory Notice -->
+<div class="p-3 rounded-lg bg-surface-container-low mb-5">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            You will be securely redirected to <span class="font-medium text-on-surface">linkedin.com</span> to grant organization permissions. RayneOps Social will never see or request your account password.
+          </p>
+</div>
+<!-- Modal Action Buttons -->
+<div class="flex items-center gap-3">
+<button class="py-2.5 px-4 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-title-sm text-title-sm" type="button">
+            Cancel
+          </button>
+<button class="flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg bg-primary-container text-on-primary hover:bg-primary transition-colors font-title-sm text-title-sm shadow-sm" type="button">
+<span>Continue to LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,46 @@
+# Infra only, for running the API and web app directly on the host (make dev-infra).
+# Host ports are chosen to avoid the RayneOps Chat stack (5433-5434 / 6380-6381 / 8001 / 3001)
+# and other local projects on 5432 / 55432. Bound to 127.0.0.1 only.
+name: rayneops-social-dev
+
+services:
+  postgres:
+    image: ankane/pgvector:v0.5.1
+    environment:
+      POSTGRES_USER: rayneops_social
+      POSTGRES_PASSWORD: rayneops_social_dev
+      POSTGRES_DB: rayneops_social_dev
+    ports:
+      - "127.0.0.1:5442:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rayneops_social -d rayneops_social_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits: { memory: 512m }
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "noeviction"]
+    ports:
+      - "127.0.0.1:6392:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits: { memory: 192m }
+
+volumes:
+  pgdata:
+    name: rayneops_social_dev_pgdata
+  redisdata:
+    name: rayneops_social_dev_redisdata

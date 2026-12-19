@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container": "#e5eeff", "on-background": "#0b1c30", "surface-variant": "#d3e4fe", "on-secondary-container": "#fffbff", "secondary": "#6b38d4", "outline-variant": "#ccc3d7", "error": "#ba1a1a", "on-secondary-fixed": "#23005c", "on-primary": "#ffffff", "outline": "#7b7486", "on-secondary-fixed-variant": "#5516be", "surface-container-low": "#eff4ff", "primary": "#5300b7", "on-tertiary": "#ffffff", "secondary-container": "#8455ef", "tertiary": "#3a4151", "surface-container-high": "#dce9ff", "surface-container-lowest": "#ffffff", "on-tertiary-fixed": "#141b2b", "on-tertiary-container": "#c8cee3", "on-primary-container": "#dac5ff", "primary-fixed": "#ebddff", "tertiary-fixed-dim": "#c0c6db", "inverse-primary": "#d3bbff", "surface-bright": "#f8f9ff", "on-tertiary-fixed-variant": "#404758", "tertiary-container": "#51586a", "surface": "#f8f9ff", "inverse-on-surface": "#eaf1ff", "background": "#f8f9ff", "error-container": "#ffdad6", "surface-container-highest": "#d3e4fe", "on-error-container": "#93000a", "on-error": "#ffffff", "secondary-fixed-dim": "#d0bcff", "inverse-surface": "#213145", "on-primary-fixed-variant": "#5b00c5", "surface-dim": "#cbdbf5", "on-surface-variant": "#4a4455", "primary-container": "#6d28d9", "on-secondary": "#ffffff", "surface-tint": "#7331df", "secondary-fixed": "#e9ddff", "primary-fixed-dim": "#d3bbff", "tertiary-fixed": "#dce2f7", "on-primary-fixed": "#250059", "on-surface": "#0b1c30" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-mobile": "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "margin": "2rem", "gutter-mobile": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem" }, "fontFamily": { "label-md": [ "Geist" ], "headline-xl-mobile": [ "Geist" ], "headline-lg": [ "Geist" ], "body-lg": [ "Geist" ], "title-sm": [ "Geist" ], "label-sm": [ "Geist" ], "body-sm": [ "Geist" ], "headline-xl": [ "Geist" ], "headline-md": [ "Geist" ], "headline-lg-mobile": [ "Geist" ], "code-inline": [ "JetBrains Mono" ], "headline-sm": [ "Geist" ], "title-md": [ "Geist" ], "body-md": [ "Geist" ] }, "fontSize": { "label-md": [ "13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" } ], "headline-xl-mobile": [ "34px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "body-lg": [ "16px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "title-sm": [ "14px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-xl": [ "48px", { "lineHeight": "54px", "letterSpacing": "-0.035em", "fontWeight": "600" } ], "headline-md": [ "24px", { "lineHeight": "30px", "letterSpacing": "-0.025em", "fontWeight": "600" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" } ], "code-inline": [ "12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-sm": [ "20px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "title-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.015em", "fontWeight": "500" } ], "body-md": [ "14px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="sticky top-0 w-full z-50 bg-surface-container-lowest border-b border-surface-container shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="RayneOps Social Monogram" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBvWfFvlB9yWrFVyK9VXg1FlyzwLscV5XUoJu9ON_5sOQYoYPp9Nu5Ib1qERJ5zjaM_cK6HiblUAlYjA4SsHbYjjbOZTVn1H01P7Rnjrg7OKV7CyD6b57iPDmz5gI3x7w1hfvh1qGdQ9WLTwdkW2QWowfJktD3-LcERyAhRMtXOqRr_1qPJd0u26dwhpI0lyGiivuV7lS7y353r9ZLB_sO1uq5N86b3dB0g8Ody88jmIA"/><span class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">RayneOps Social</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-on-surface font-semibold"><a aria-current="page" class="transition-colors text-on-surface font-semibold" data-path="product" href="#">Product</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="features" href="#">Features</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="#">FAQ</a></nav><div class="flex items-center gap-space-sm"><a class="font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface px-space-md py-space-sm transition-colors" data-path="login" href="#">Log in</a><a class="font-title-sm text-title-sm bg-primary-container text-on-primary hover:bg-primary px-space-md py-space-sm rounded-xl transition-all shadow-sm" data-path="get-started" href="#">Get Started</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- =========================================================================
+       SECTION 2: HERO
+       ========================================================================= -->
+<section class="w-full max-w-[1200px] mx-auto py-20 px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Column: Copy & Actions -->
+<div class="lg:col-span-6 flex flex-col items-start">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 mb-6 shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">YOUR AI SOCIAL MEDIA TEAM</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-bold tracking-tight leading-[1.12]">
+          Your brand has a story. Let your AI team tell it.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed mt-6">
+          Plan, create and schedule social content across LinkedIn, Instagram, Facebook and X. Train your AI on your business, review every post and stay in control.
+        </p>
+<div class="flex flex-wrap items-center gap-4 mt-8 w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary px-7 py-3.5 rounded-xl font-title-sm text-title-sm font-medium shadow-md shadow-primary/20 hover:bg-primary active:scale-[0.98] transition-all" href="#">
+<span>Build Your AI Team</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 bg-surface-container-lowest border border-outline-variant/50 text-on-surface px-6 py-3.5 rounded-xl font-title-sm text-title-sm font-medium hover:bg-surface-container-low active:scale-[0.98] transition-all" href="#how-it-works">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+<span>See How It Works</span>
+</a>
+</div>
+<div class="flex items-center gap-2.5 mt-6 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+<span>Your brand voice. Your approval. Your accounts.</span>
+</div>
+</div>
+<!-- Right Column: Interactive Realistic UI Mockup -->
+<div class="lg:col-span-6 relative">
+<!-- Ambient decorative backing glow -->
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/10 via-secondary/10 to-transparent rounded-3xl blur-2xl -z-10 pointer-events-none"></div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl shadow-xl overflow-hidden">
+<!-- Mockup Header -->
+<div class="bg-surface-container-low px-4 py-3 border-b border-outline-variant/30 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error/70 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-amber-400 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+<span class="font-label-md text-label-md text-on-surface-variant ml-2 font-medium">RayneOps Social Workspace</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span> Pipeline Active
+              </span>
+</div>
+</div>
+<!-- Mockup Body -->
+<div class="p-5 space-y-4">
+<!-- Calendar Mini Strip -->
+<div class="bg-surface-container-low/60 rounded-xl p-3 border border-outline-variant/20">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Weekly Content Pipeline</span>
+<span class="font-code-inline text-code-inline text-on-surface-variant">Oct 14 - Oct 18</span>
+</div>
+<div class="grid grid-cols-5 gap-2 text-center">
+<div class="bg-surface-container-lowest rounded-lg p-2 border border-outline-variant/30">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Mon</div>
+<span class="inline-block mt-1 w-2 h-2 rounded-full bg-blue-600" title="LinkedIn"></span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-2 border border-outline-variant/30">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Tue</div>
+<span class="inline-block mt-1 w-2 h-2 rounded-full bg-black" title="X"></span>
+</div>
+<div class="bg-primary/10 rounded-lg p-2 border border-primary/30 ring-1 ring-primary/20">
+<div class="font-label-sm text-label-sm text-primary font-bold">Wed</div>
+<div class="flex items-center justify-center gap-1 mt-1">
+<span class="w-1.5 h-1.5 rounded-full bg-pink-600"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-2 border border-outline-variant/30">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Thu</div>
+<span class="inline-block mt-1 w-2 h-2 rounded-full bg-blue-700" title="Facebook"></span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-2 border border-outline-variant/30">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Fri</div>
+<span class="inline-block mt-1 w-2 h-2 rounded-full bg-blue-600"></span>
+</div>
+</div>
+</div>
+<!-- Featured Draft Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 shadow-sm relative">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-label-sm text-label-sm font-semibold">LinkedIn Post</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Wednesday, 09:30 AM</span>
+</div>
+<span class="bg-[#FAF5FF] text-[#6D28D9] border border-[#E9D5FF] px-2.5 py-0.5 rounded-full font-label-sm text-label-sm font-semibold tracking-wide">
+                  Awaiting approval
+                </span>
+</div>
+<h4 class="font-title-sm text-title-sm font-semibold text-on-surface mb-2">
+                Product Announcement: RayneOps Social 2.0
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-3 bg-surface-container-low/40 p-2.5 rounded-lg border border-outline-variant/20">
+                "Scaling multi-platform social media without hiring a fragmented agency team shouldn't be an operational bottleneck. Today we're unveiling RayneOps Social 2.0 — your autonomous brand studio..."
+              </p>
+<!-- Image Placeholder & Character Count -->
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/20">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">image</span>
+<span>1 Visual Asset Attached (1200x628)</span>
+</div>
+<span class="font-code-inline text-code-inline text-on-surface-variant">412 / 3,000 chars</span>
+</div>
+<!-- Action Controls -->
+<div class="grid grid-cols-3 gap-2 mt-4 pt-3 border-t border-outline-variant/20">
+<button class="bg-primary text-on-primary hover:bg-primary-container px-3 py-1.5 rounded-lg font-title-sm text-[12px] font-medium transition-colors flex items-center justify-center gap-1 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span> Approve Post
+                </button>
+<button class="bg-surface-container border border-outline-variant/40 hover:bg-surface-variant text-on-surface px-3 py-1.5 rounded-lg font-title-sm text-[12px] font-medium transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">history_edu</span> Request Revisions
+                </button>
+<button class="bg-surface-container-lowest border border-outline-variant/40 hover:bg-surface-container-low text-on-surface-variant px-3 py-1.5 rounded-lg font-title-sm text-[12px] font-medium transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">edit</span> Edit Copy
+                </button>
+</div>
+</div>
+<!-- Floating AI Strategy Callout -->
+<div class="bg-gradient-to-r from-primary-fixed/30 to-secondary-fixed/30 rounded-xl p-3 border border-primary/20 flex items-start gap-3">
+<div class="w-7 h-7 rounded-lg bg-primary-container flex items-center justify-center text-on-primary flex-shrink-0 shadow-sm mt-0.5">
+<span class="material-symbols-outlined text-[16px]">psychology</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Strategy Director Recommendation</span>
+<span class="font-code-inline text-code-inline text-primary/80">+18% Resonance</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  "Focus on founder insights &amp; customer engineering wins this week — estimated +18% qualitative engagement based on past 30-day cohort data."
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 3: PLATFORM STRIP
+       ========================================================================= -->
+<section class="w-full py-14 border-y border-outline-variant/30 bg-surface-container-lowest/70 backdrop-blur-sm">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center mb-8">
+<h2 class="font-label-sm text-label-sm font-semibold tracking-wider text-on-surface-variant uppercase">
+          One workspace. Four social platforms.
+        </h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- LinkedIn -->
+<div class="bg-surface-container-low/80 hover:bg-surface-container border border-outline-variant/30 rounded-xl p-4 transition-all flex flex-col items-center text-center group">
+<div class="w-10 h-10 rounded-lg bg-blue-600/10 text-blue-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">corporate_fare</span>
+</div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">LinkedIn</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Company Pages &amp; Profiles</span>
+</div>
+<!-- Facebook -->
+<div class="bg-surface-container-low/80 hover:bg-surface-container border border-outline-variant/30 rounded-xl p-4 transition-all flex flex-col items-center text-center group">
+<div class="w-10 h-10 rounded-lg bg-blue-700/10 text-blue-800 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">hub</span>
+</div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Facebook Pages</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pages &amp; Creator Accounts</span>
+</div>
+<!-- Instagram -->
+<div class="bg-surface-container-low/80 hover:bg-surface-container border border-outline-variant/30 rounded-xl p-4 transition-all flex flex-col items-center text-center group">
+<div class="w-10 h-10 rounded-lg bg-pink-600/10 text-pink-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">photo_camera</span>
+</div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Instagram Professional</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Business &amp; Creator Grid</span>
+</div>
+<!-- X -->
+<div class="bg-surface-container-low/80 hover:bg-surface-container border border-outline-variant/30 rounded-xl p-4 transition-all flex flex-col items-center text-center group">
+<div class="w-10 h-10 rounded-lg bg-slate-900/10 text-slate-900 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">terminal</span>
+</div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">X</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Posts &amp; Thread Sequences</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center mt-6">
+        Available publishing features depend on platform permissions and account type.
+      </p>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 4: HOW IT WORKS
+       ========================================================================= -->
+<section class="w-full max-w-[1200px] mx-auto py-24 px-6" id="how-it-works">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">WORKFLOW</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+        From brand knowledge to a week of content.
+      </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-3">
+        A deterministic human-in-the-loop autonomous pipeline that aligns strategic narrative with complete editorial command.
+      </p>
+</div>
+<!-- 4 Horizontal Step Cards with subtle connecting line -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+<!-- Step 01 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-primary/40 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-code-inline text-headline-sm font-bold text-primary">01</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">menu_book</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Teach your AI</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            Share your business, audience and brand voice.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/30 space-y-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Tone calibration</span>
+<span class="text-primary font-medium">Authoritative</span>
+</div>
+<div class="w-full bg-outline-variant/30 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-3/4"></div>
+</div>
+<span class="font-code-inline text-[11px] text-on-surface-variant block truncate">repo: brand_voice_v3.json</span>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-primary/40 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-code-inline text-headline-sm font-bold text-primary">02</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">calendar_month</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Set your schedule</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            Choose platforms, content types and weekly posting frequency.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/30 space-y-1.5">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5 text-on-surface">
+<span class="w-2 h-2 rounded-full bg-blue-600"></span> LinkedIn
+            </span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">3 posts / wk</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="flex items-center gap-1.5 text-on-surface">
+<span class="w-2 h-2 rounded-full bg-pink-600"></span> Instagram
+            </span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">4 stories / wk</span>
+</div>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-primary/40 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-code-inline text-headline-sm font-bold text-primary">03</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">fact_check</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Review your content</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            Edit and approve AI-generated posts before publishing.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/30">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Diff Editor</span>
+<span class="font-label-sm text-label-sm text-emerald-600 font-medium">Ready</span>
+</div>
+<div class="h-6 bg-surface-container-lowest rounded flex items-center justify-between px-2 text-[11px] font-medium text-primary">
+<span>One-click Signoff</span>
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+</div>
+</div>
+</div>
+<!-- Step 04 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-primary/40 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-code-inline text-headline-sm font-bold text-primary">04</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">send_time_extension</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Publish and learn</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            Schedule approved posts and track available performance metrics.
+          </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/30 space-y-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Queue status</span>
+<span class="text-emerald-600 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Synced
+            </span>
+</div>
+<span class="font-code-inline text-[11px] text-on-surface-variant block">Dispatch verified: API 200 OK</span>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 5: PRODUCT FEATURE SHOWCASE
+       ========================================================================= -->
+<section class="w-full max-w-[1200px] mx-auto py-24 px-6 space-y-28">
+<!-- Feature A (Text Left, UI Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">INTELLIGENT KNOWLEDGE BASE</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+          Content that actually sounds like your business.
+        </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mt-4">
+          Upload your whitepapers, case studies, website copy, and ICP definitions. RayneOps Social continuously grounds generation in authentic company facts, preventing generic AI platitudes.
+        </p>
+<div class="mt-6 flex flex-col gap-3">
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Eliminates synthetic corporate buzzwords with semantic boundaries</span>
+</div>
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Real-time ingestion of updated release roadmaps &amp; feature specs</span>
+</div>
+</div>
+</div>
+<!-- Feature A UI Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-lg">
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">dataset</span>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Brand Knowledge Repository</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-label-sm font-medium border border-emerald-200">
+              Synced &amp; Active
+            </span>
+</div>
+<!-- ICP & Tone Parameters -->
+<div class="grid grid-cols-2 gap-4 mb-5">
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/20">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Target Persona</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">Enterprise B2B Decision Makers</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/20">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Dominant Tone</span>
+<span class="font-body-md text-body-md font-semibold text-primary">Pragmatic &amp; Analytical</span>
+</div>
+</div>
+<!-- Document List -->
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Grounding Source Artifacts</span>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest border border-outline-variant/30 hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-red-500 text-[20px]">picture_as_pdf</span>
+<div>
+<div class="font-title-sm text-title-sm font-medium text-on-surface">Q3_Product_Roadmap.pdf</div>
+<div class="font-code-inline text-[11px] text-on-surface-variant">2.4 MB • Indexed 2 hrs ago</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-emerald-600 text-[18px]">verified_user</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-lowest border border-outline-variant/30 hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-500 text-[20px]">description</span>
+<div>
+<div class="font-title-sm text-title-sm font-medium text-on-surface">Brand_Guidelines_v2.pdf</div>
+<div class="font-code-inline text-[11px] text-on-surface-variant">8.1 MB • Strict Tone Enforced</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-emerald-600 text-[18px]">verified_user</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature B (UI Left, Text Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Feature B UI Card -->
+<div class="lg:col-span-6 order-2 lg:order-1">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-lg">
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-5">
+<div>
+<span class="font-title-sm text-title-sm font-semibold text-on-surface block">Orchestration Calendar</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cross-timezone distribution pacing</span>
+</div>
+<div class="flex gap-1.5">
+<span class="px-2 py-1 rounded bg-surface-container text-on-surface font-code-inline text-[11px]">UTC-5</span>
+<span class="px-2 py-1 rounded bg-primary text-on-primary font-code-inline text-[11px]">Multi-Channel</span>
+</div>
+</div>
+<!-- Schedule Grid Visual -->
+<div class="space-y-3">
+<div class="flex items-center justify-between p-3 rounded-xl bg-blue-50/60 border border-blue-200">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs">in</div>
+<div>
+<div class="font-title-sm text-title-sm font-medium text-on-surface">Case Study: Enterprise Cloud Migration</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Scheduled: Tue, 08:45 AM • LinkedIn Page</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-blue-700 bg-blue-100/60 px-2 py-1 rounded">Queued</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-slate-100/80 border border-slate-300">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-black text-white flex items-center justify-center font-bold text-xs">X</div>
+<div>
+<div class="font-title-sm text-title-sm font-medium text-on-surface">Tech Thread: Zero-Downtime Releases</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Scheduled: Wed, 01:15 PM • 6-part thread</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-slate-800 bg-slate-200 px-2 py-1 rounded">Approved</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-pink-50/60 border border-pink-200">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-pink-600 text-white flex items-center justify-center font-bold text-xs">IG</div>
+<div>
+<div class="font-title-sm text-title-sm font-medium text-on-surface">Carousel: 5 Metrics That Actually Matter</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Scheduled: Thu, 11:00 AM • Carousel (4 slides)</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-pink-700 bg-pink-100/60 px-2 py-1 rounded">Staged</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature B Copy -->
+<div class="lg:col-span-6 order-1 lg:order-2 flex flex-col items-start">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">CADENCE &amp; ORCHESTRATION</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+          A calendar that stays ahead.
+        </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mt-4">
+          Never stare at a blank drafting screen on Monday morning. The scheduling engine plans balanced multi-channel distribution days in advance, adjusting post pacing across target time zones.
+        </p>
+<div class="mt-6 flex flex-col gap-3">
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+<span>Intelligent pacing based on target geographic time windows</span>
+</div>
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">auto_awesome_motion</span>
+<span>Cross-platform thematic synchronization with zero duplication</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature C (Text Left, UI Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Feature C Copy -->
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">ABSOLUTE GOVERNANCE</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+          Your approval is part of the workflow.
+        </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mt-4">
+          Autonomous creation with total human oversight. No post is ever published without explicit approval. Request instant rewrites, adjust tone sliders on the fly, or publish with a single tap.
+        </p>
+<div class="mt-6 flex flex-col gap-3">
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Strict zero-autonomous-publish guarantee across all connected channels</span>
+</div>
+<div class="flex items-center gap-2 font-body-md text-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">tune</span>
+<span>One-click tone shifting: Sharper, More Casual, or Highlight ROI</span>
+</div>
+</div>
+</div>
+<!-- Feature C UI Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-lg">
+<div class="flex items-center justify-between pb-3 border-b border-outline-variant/20 mb-4">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Pre-Publish Review Modal</span>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2.5 py-0.5 rounded-full font-medium">Pending Sign-off</span>
+</div>
+<!-- Tone Shift Triggers -->
+<div class="flex items-center gap-2 mb-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Angle Variant:</span>
+<button class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" type="button">Sharper</button>
+<button class="px-2.5 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold" type="button">Highlight ROI</button>
+<button class="px-2.5 py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors" type="button">More Casual</button>
+</div>
+<!-- Edit Canvas -->
+<div class="p-3.5 bg-surface-container-low rounded-xl border border-outline-variant/20 mb-4 font-body-sm text-body-sm text-on-surface leading-relaxed">
+            "Most teams measure social by gross impressions. High-performing engineering brands measure by qualified pipeline resonance. Here are 3 tactical frameworks we adopted to turn organic updates into executive touchpoints..."
+          </div>
+<!-- Modal Actions -->
+<div class="flex items-center justify-between pt-2">
+<button class="font-title-sm text-title-sm text-on-surface-variant hover:text-on-surface flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">sync</span> Regenerate Angle
+            </button>
+<button class="bg-primary text-on-primary px-5 py-2.5 rounded-xl font-title-sm text-title-sm font-medium hover:bg-primary-container transition-all shadow-sm flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Approve &amp; Schedule</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 6: THE AI TEAM
+       ========================================================================= -->
+<section class="w-full py-24 bg-surface-container-low/60 border-y border-outline-variant/30 px-6">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">SPECIALIZED CAPABILITIES</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+          Seven specialists. One coordinated workflow.
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-3">
+          A coordinated pipeline of specialized AI capabilities working in tandem — not disconnected bots or independent models.
+        </p>
+</div>
+<!-- 7 Specialized Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+<!-- 1. Strategy Director -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Strategy Director</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Targeting, narrative arcs &amp; pillar distribution aligned to enterprise goals.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Pillar Architecture</span>
+</div>
+<!-- 2. Research Analyst -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">query_stats</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Research Analyst</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Industry topic discovery &amp; competitor positioning signals across feeds.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Topic Discovery</span>
+</div>
+<!-- 3. Content Writer -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Content Writer</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Platform-native copy crafted in your exact validated brand voice.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Native Emulation</span>
+</div>
+<!-- 4. Creative Director -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Creative Director</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Visual framing, aspect-ratio planning &amp; carousel storyboards.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Multi-Asset Staging</span>
+</div>
+<!-- 5. Publishing Manager -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">send_and_archive</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Publishing Manager</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Queue timing, platform formatting &amp; publishing verification.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Automated Dispatch</span>
+</div>
+<!-- 6. Community Manager -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Community Manager</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Drafting contextual response suggestions for your team's review.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Reply Drafting</span>
+</div>
+<!-- 7. Growth Analyst -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-2xl p-5 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between md:col-span-2 lg:col-span-1">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<h4 class="font-title-md text-title-md font-semibold text-on-surface mb-1">Growth Analyst</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Audience engagement insights &amp; continuous cadence optimization.
+            </p>
+</div>
+<span class="font-code-inline text-[11px] text-primary/80 mt-4 block">Cohort Feedback</span>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 7: PRICING EXPLANATION
+       ========================================================================= -->
+<section class="w-full max-w-[1200px] mx-auto py-24 px-6" id="pricing">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">TRANSPARENT VALUE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+        Pay for the work your business needs.
+      </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-3">
+        Tailor your plan by workload volume and target platforms. No opaque tiers or hidden per-seat fees.
+      </p>
+</div>
+<!-- Simulator Container -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-3xl p-8 lg:p-10 shadow-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Left: Configuration Inputs -->
+<div class="lg:col-span-7 space-y-7">
+<!-- Channels -->
+<div>
+<label class="font-title-sm text-title-sm font-semibold text-on-surface block mb-3">1. Connected Platforms</label>
+<div class="flex flex-wrap gap-2.5">
+<span class="px-4 py-2 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-medium cursor-pointer shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">check</span> LinkedIn
+              </span>
+<span class="px-4 py-2 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-medium cursor-pointer shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">check</span> Instagram
+              </span>
+<span class="px-4 py-2 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-medium cursor-pointer shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">check</span> Facebook
+              </span>
+<span class="px-4 py-2 rounded-xl bg-primary text-on-primary font-title-sm text-title-sm font-medium cursor-pointer shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">check</span> X
+              </span>
+</div>
+</div>
+<!-- Weekly Posts Frequency -->
+<div>
+<label class="font-title-sm text-title-sm font-semibold text-on-surface block mb-3">2. Target Weekly Cadence</label>
+<div class="grid grid-cols-3 gap-3">
+<div class="p-3.5 rounded-xl border border-outline-variant/30 text-center cursor-pointer hover:border-primary/40 bg-surface-container-low">
+<div class="font-title-sm text-title-sm font-medium text-on-surface">3 posts / wk</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Baseline</div>
+</div>
+<div class="p-3.5 rounded-xl border-2 border-primary bg-primary/5 text-center cursor-pointer">
+<div class="font-title-sm text-title-sm font-semibold text-primary">5 posts / wk</div>
+<div class="font-label-sm text-label-sm text-primary font-medium">Growth Target</div>
+</div>
+<div class="p-3.5 rounded-xl border border-outline-variant/30 text-center cursor-pointer hover:border-primary/40 bg-surface-container-low">
+<div class="font-title-sm text-title-sm font-medium text-on-surface">10+ posts / wk</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">High Velocity</div>
+</div>
+</div>
+</div>
+<!-- Formats & Engagement Toggle -->
+<div>
+<label class="font-title-sm text-title-sm font-semibold text-on-surface block mb-3">3. Included Asset Formats</label>
+<div class="grid grid-cols-2 gap-3">
+<div class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-[18px]">check_box</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Multi-Image &amp; Carousels</span>
+</div>
+<div class="flex items-center gap-2 p-3 rounded-xl bg-surface-container-low border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-[18px]">check_box</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Thought Leadership Threads</span>
+</div>
+</div>
+<!-- Contextual Reply Toggle -->
+<div class="mt-4 flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low/70 border border-outline-variant/20">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary">forum</span>
+<div>
+<div class="font-title-sm text-title-sm font-semibold text-on-surface">Contextual Reply Staging</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Draft intelligent responses to inbound audience comments</div>
+</div>
+</div>
+<span class="w-11 h-6 bg-primary rounded-full inline-flex items-center justify-end px-1 cursor-pointer">
+<span class="w-4 h-4 rounded-full bg-white"></span>
+</span>
+</div>
+</div>
+</div>
+<!-- Right: Quotation Summary Panel -->
+<div class="lg:col-span-5 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/30 mb-5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Allocated Workload Units</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">
+                Growth Cadence — 4 Platforms
+              </span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Strategy &amp; Pillar Planning</span>
+<span class="font-medium text-on-surface">Included (4/mo)</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Custom Editorial Drafts</span>
+<span class="font-medium text-on-surface">20 Posts / month</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Multi-Format Creative Direction</span>
+<span class="font-medium text-on-surface">Visual Framing Enabled</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Community Inbound Assistance</span>
+<span class="font-medium text-on-surface">Active</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 mb-6">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-1">Custom Monthly Workload Quote</div>
+<div class="font-title-md text-title-md font-semibold text-primary">
+                Calculated on configured frequency
+              </div>
+<div class="font-body-sm text-[12px] text-on-surface-variant mt-1">Predictable pricing based entirely on publication velocity.</div>
+</div>
+</div>
+<div>
+<button class="w-full bg-primary text-on-primary py-3.5 rounded-xl font-title-sm text-title-sm font-medium hover:bg-primary-container transition-all shadow-md" type="button">
+              Configure Your Plan
+            </button>
+<p class="font-body-sm text-[11px] text-on-surface-variant text-center mt-3">
+              Your quotation is calculated from your selected workload. External platform charges may apply.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 8: SAFETY AND CONTROL
+       ========================================================================= -->
+<section class="w-full max-w-[1200px] mx-auto py-24 px-6">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">SECURITY &amp; TRUST</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+        Built for your brand. Controlled by you.
+      </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-3">
+        Engineered with strict isolation and explicit human authorization gates across every dispatch channel.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-7 shadow-sm">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[24px]">gavel</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Approval before publishing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Zero autonomous surprises. Every draft remains in isolated sandbox environments until an authorized team member reviews and signs off.
+        </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-7 shadow-sm">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[24px]">vpn_key</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Secure account connections</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Official OAuth 2.0 integrations with LinkedIn, Meta Graph API, and X API. Access tokens are encrypted at rest with hardware-backed AES-256.
+        </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-7 shadow-sm">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[24px]">history</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">Clear publishing history</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Full immutable audit trail of AI drafts, revision iterations, human signoffs, and timestamped network publishing logs.
+        </p>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center max-w-3xl mx-auto mt-12">
+      RayneOps Social operates strictly within authorized platform API boundaries. Available capabilities respect individual platform developer terms and user permission scopes.
+    </p>
+</section>
+<!-- =========================================================================
+       SECTION 9: FAQ
+       ========================================================================= -->
+<section class="w-full py-24 bg-surface-container-low/60 border-t border-outline-variant/30 px-6" id="faq">
+<div class="max-w-[900px] mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-sm text-label-sm font-semibold text-primary uppercase tracking-wider">FREQUENTLY ASKED QUESTIONS</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-2">
+          Everything you need to know about RayneOps Social.
+        </h2>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            Can I review posts before publishing?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Yes, absolutely. By design, no content is ever published automatically without your explicit manual review and approval. You maintain complete editorial authority.
+          </p>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            Which platforms are supported?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            RayneOps Social officially connects with LinkedIn Company Pages &amp; Personal Profiles, Instagram Professional accounts, Facebook Pages, and X accounts through official verified APIs.
+          </p>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            Can the AI learn my writing style?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Yes. You can feed your past high-performing posts, brand guidelines, whitepapers, and customer FAQs into the Brand Knowledge system to emulate your exact tone and voice guidelines.
+          </p>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            Can I change my weekly schedule?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            You can adjust publishing cadence, pause queued items, or reschedule posts across days at any moment directly from the calendar workspace.
+          </p>
+</div>
+<!-- Item 5 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            Does the AI automatically comment on other people's posts?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            No. RayneOps Social does not perform unauthorized automated engagement or unsolicited spam comments. It can draft contextual replies for your incoming comments, but publishing requires human review.
+          </p>
+</div>
+<!-- Item 6 -->
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface mb-2">
+            How is my subscription calculated?
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Pricing scales predictably with your chosen workload — the number of active channels, target weekly post volume, and content format requirements.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================================
+       SECTION 10: FINAL CTA
+       ========================================================================= -->
+<section class="max-w-[1200px] w-full mx-auto px-6 mb-20">
+<div class="py-20 px-8 rounded-3xl bg-[#1e1035] text-white text-center relative overflow-hidden shadow-2xl border border-secondary/30">
+<!-- Ambient purple background glow -->
+<div class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/30 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-headline-xl text-headline-xl text-white font-bold tracking-tight leading-tight">
+          Give your brand a team that keeps creating.
+        </h2>
+<p class="font-body-lg text-body-lg text-slate-300 mt-4 leading-relaxed">
+          Join forward-thinking marketing teams scaling their social presence with authentic AI orchestration.
+        </p>
+<div class="mt-8 flex flex-wrap justify-center gap-4">
+<a class="bg-white text-purple-950 font-title-sm text-title-sm font-semibold px-8 py-3.5 rounded-xl hover:bg-slate-100 transition-all shadow-md" href="#">
+            Get Started
+          </a>
+<a class="bg-purple-900/60 border border-purple-700/50 text-white font-title-sm text-title-sm font-medium px-8 py-3.5 rounded-xl hover:bg-purple-900/80 transition-all" href="#features">
+            Explore Features
+          </a>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-surface-container py-space-xl"><div class="max-w-[1200px] mx-auto px-gutter"><div class="flex flex-col md:flex-row items-center justify-between gap-space-md pb-space-lg border-b border-surface-container"><div class="flex flex-col items-center md:items-start gap-space-xs"><div class="flex items-center gap-space-sm"><img alt="RayneOps Social Monogram" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBvWfFvlB9yWrFVyK9VXg1FlyzwLscV5XUoJu9ON_5sOQYoYPp9Nu5Ib1qERJ5zjaM_cK6HiblUAlYjA4SsHbYjjbOZTVn1H01P7Rnjrg7OKV7CyD6b57iPDmz5gI3x7w1hfvh1qGdQ9WLTwdkW2QWowfJktD3-LcERyAhRMtXOqRr_1qPJd0u26dwhpI0lyGiivuV7lS7y353r9ZLB_sO1uq5N86b3dB0g8Ody88jmIA"/><span class="font-title-sm text-title-sm text-on-surface font-semibold tracking-tight">RayneOps Social</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">An intelligent product by RayneOps.</p></div><nav class="flex flex-wrap items-center justify-center gap-space-md"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="product" href="#">Product</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="features" href="#">Features</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy" href="#">Privacy</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms" href="#">Terms</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between text-on-surface-variant"><p class="font-body-sm text-body-sm">© RayneOps. All rights reserved.</p><div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>Operational Systems Active</span></div></div></div></footer></body></html>
